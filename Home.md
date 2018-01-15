@@ -23,3 +23,6 @@ Everything happens in `createReactApp.js`. It takes in a project name as an argu
 ### Things `create-react-app` can do that mine doesn't do:
 * support yarn
 * check versions (on anything)
+
+### Next steps:
+* write scripts that start up a web server (and automatically rerun webpack) for you
