@@ -1,6 +1,6 @@
 Welcome to the henry-create-react-app wiki!
 
-# How it works (at the moment)
+## How it works (at the moment)
 Inside `package.json` we have this:
 ```
 {
@@ -16,13 +16,28 @@ Currently the only thing in `index.js` is `require('./createReactApp')`, so it's
 
 Everything happens in `createReactApp.js`. It takes in a project name as an argument, creates a `package.json` file in a folder with the project name, and installs dependencies. It's currently hardcoded to install dependencies by simply running the command `npm install -s react react-dom redux`.
 
-### Some nice little things it does:
+## Template Files
+These files are copied into the newly created react apps to get a jumpstart on development.
+
+**`main.js`**
+* entry point of the app, sets up redux and renders the app
+
+**`App.js`**
+* base react app component
+
+**`index.html`**
+* basic html frame to hold the app
+
+**`webpack.config.js`**
+* config file for webpack, specifies entry point (main.js), output filename (bundle.js), and loaders (babel-loader)
+
+## Some nice little things it does:
 * checks the project name conforms to npm standards, and isn't the same as one of the dependencies
 * checks that it's safe to create a project in that directory (i.e it's not overwriting anything else)
 
-### Things `create-react-app` can do that mine doesn't do:
+## Things `create-react-app` can do that mine doesn't do:
 * support yarn
 * check versions (on anything)
 
-### Next steps:
+## Next steps:
 * write scripts that start up a web server (and automatically rerun webpack) for you
