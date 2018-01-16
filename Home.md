@@ -31,6 +31,12 @@ These files are copied into the newly created react apps to get a jumpstart on d
 **`webpack.config.js`**
 * config file for webpack, specifies entry point (main.js), output filename (bundle.js), and loaders (babel-loader)
 
+**`.babelrc`**
+* config file for babel, defines presets
+
+**`.gitignore`**
+* provides default git ignore for the project (which has a git repo initialized in it automatically)
+
 ## Some nice little things it does:
 * checks the project name conforms to npm standards, and isn't the same as one of the dependencies
 * checks that it's safe to create a project in that directory (i.e it's not overwriting anything else)
